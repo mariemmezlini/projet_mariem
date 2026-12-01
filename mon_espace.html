@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Espace - Automobili Lamborghini</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0b0b0b;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background-color: #111111;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        header img {
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        header ul {
+            list-style: none;
+        }
+
+        header ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        header ul li a:hover {
+            color: #d4af37;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 30px 0;
+            color: #d4af37;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .espace-wrapper {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            padding: 20px 40px;
+            flex-wrap: wrap;
+        }
+
+        .profil-box,
+        .garage-box {
+            background-color: #161616;
+            border: 1px solid #333333;
+            border-radius: 8px;
+            padding: 25px;
+            width: 460px;
+        }
+
+        .profil-box h2,
+        .garage-box h2 {
+            color: #d4af37;
+            margin-bottom: 15px;
+        }
+
+        .profil-box p,
+        .car-item p {
+            margin-bottom: 8px;
+        }
+
+        .badge-vip {
+            background-color: #d4af37;
+            color: #000000;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 0.85rem;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #333333;
+            margin: 18px 0;
+        }
+
+        h3 {
+            color: #ffffff;
+            margin-bottom: 12px;
+            font-size: 1.05rem;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        form label {
+            margin-bottom: 4px;
+            font-size: 0.9rem;
+            color: #cccccc;
+        }
+
+        form input {
+            margin-bottom: 12px;
+            padding: 9px;
+            background-color: #222222;
+            border: 1px solid #444444;
+            color: #ffffff;
+            border-radius: 4px;
+        }
+
+        .btn-gold {
+            padding: 10px;
+            background-color: #d4af37;
+            color: #000000;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        .btn-gold:hover {
+            background-color: #f1c40f;
+        }
+
+        .feedback-msg {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .car-item {
+            background-color: #1f1f1f;
+            border: 1px solid #333333;
+            border-left: 4px solid #d4af37;
+            border-radius: 6px;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        .car-item h3 {
+            color: #d4af37;
+            margin-bottom: 6px;
+        }
+
+        .statut-livre {
+            color: #2ecc71;
+            font-weight: bold;
+        }
+
+        .statut-cours {
+            color: #f39c12;
+            font-weight: bold;
+        }
+
+        .btn-outline {
+            margin-top: 8px;
+            padding: 7px 14px;
+            background-color: transparent;
+            border: 1px solid #d4af37;
+            color: #d4af37;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .btn-outline:hover {
+            background-color: #d4af37;
+            color: #000000;
+        }
+
+        .certificat-box {
+            display: none;
+            margin-top: 12px;
+            padding: 12px;
+            background-color: #222222;
+            border: 1px solid #d4af37;
+            border-radius: 6px;
+            color: #f1c40f;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 30px 40px;
+            background-color: #111111;
+            border-top: 1px solid #333333;
+            text-align: center;
+        }
+
+        footer p {
+            max-width: 800px;
+            margin: 0 auto 15px auto;
+            font-size: 0.9rem;
+            color: #aaaaaa;
+        }
+
+        footer a {
+            color: #d4af37;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+
+        footer input[type="email"] {
+            padding: 8px;
+            background: #222222;
+            border: 1px solid #444444;
+            color: #ffffff;
+        }
+
+        footer input[type="button"] {
+            padding: 8px 15px;
+            background: #d4af37;
+            color: #000000;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="Capture d’écran_1-11-2026_102330_www.bing.com.jpeg" width="100" height="50" alt="Logo Lamborghini">
+        <ul>
+            <li>
+                <a href="accuiel.html">ACCUEIL</a>
+                <a href="modele.html">MODELES</a>
+                <a href="mon_espace.html">MON ESPACE</a>
+            </li>
+        </ul>
+    </header>
+
+    <h1>Mon Espace Client</h1>
+
+    <main class="espace-wrapper">
+        <!-- Compte / Profil -->
+        <section class="profil-box">
+            <h2>Mon Compte</h2>
+            <p><strong>Nom et Prénom :</strong> <span id="user-nom">Mariem Mezlini</span></p>
+            <p><strong>Email :</strong> <span id="user-email">mariem.mezlini@email.com</span></p>
+            <p><strong>Téléphone :</strong> <span id="user-tel">+216 22 000 000</span></p>
+            <p><strong>Statut :</strong> <span class="badge-vip">Client Lamborghini</span></p>
+
+            <hr>
+
+            <h3>Modifier mon compte</h3>
+            <form id="profil-form">
+                <label for="new-nom">Nom et Prénom :</label>
+                <input type="text" id="new-nom" placeholder="Nouveau nom">
+
+                <label for="new-email">Email :</label>
+                <input type="email" id="new-email" placeholder="Nouvel email">
+
+                <label for="new-tel">Téléphone :</label>
+                <input type="tel" id="new-tel" placeholder="Nouveau téléphone">
+
+                <button type="submit" class="btn-gold">Enregistrer</button>
+            </form>
+            <p id="profil-msg" class="feedback-msg"></p>
+        </section>
+
+        <!-- Voitures achetées -->
+        <section class="garage-box">
+            <h2>Mes Voitures Achetées</h2>
+
+            <div class="car-item">
+                <h3>Lamborghini Revuelto</h3>
+                <p><strong>Couleur :</strong> Giallo Inti</p>
+                <p><strong>Date d'achat :</strong> 15/10/2026</p>
+                <p><strong>Prix :</strong> 500 000 €</p>
+                <p><strong>Statut :</strong> <span class="statut-livre">Livrée</span></p>
+                <button type="button" class="btn-outline" id="btn-cert-1">Voir certificat</button>
+            </div>
+
+            <div class="car-item">
+                <h3>Lamborghini Urus Performante</h3>
+                <p><strong>Couleur :</strong> Nero Helene</p>
+                <p><strong>Date d'achat :</strong> 20/11/2026</p>
+                <p><strong>Prix :</strong> 260 000 €</p>
+                <p><strong>Statut :</strong> <span class="statut-cours">En préparation</span></p>
+                <button type="button" class="btn-outline" id="btn-cert-2">Voir certificat</button>
+            </div>
+
+            <p id="certificat-msg" class="certificat-box"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Lamborghini – A Legacy of Excellence. Founded in 1963 by Ferruccio Lamborghini in Sant'Agata Bolognese, Italy.</p>
+        <a href="#">lambo instagram</a>
+        <input placeholder="Votre email" type="email" id="email">
+        <input type="button" value="ok" id="ok">
+    </footer>
+
+    <script>
+        // Fonction fléchée : modifier les infos du compte
+        const modifierCompte = (event) => {
+            event.preventDefault();
+
+            const nom = document.getElementById("new-nom").value.trim();
+            const email = document.getElementById("new-email").value.trim();
+            const tel = document.getElementById("new-tel").value.trim();
+            const msg = document.getElementById("profil-msg");
+
+            if (nom === "" && email === "" && tel === "") {
+                msg.style.color = "#e74c3c";
+                msg.textContent = "Remplissez au moins un champ.";
+                return;
+            }
+
+            if (nom !== "") {
+                document.getElementById("user-nom").textContent = nom;
+            }
+            if (email !== "") {
+                if (email.indexOf("@") === -1) {
+                    msg.style.color = "#e74c3c";
+                    msg.textContent = "Email invalide.";
+                    return;
+                }
+                document.getElementById("user-email").textContent = email;
+            }
+            if (tel !== "") {
+                document.getElementById("user-tel").textContent = tel;
+            }
+
+            msg.style.color = "#2ecc71";
+            msg.textContent = "Compte mis à jour.";
+            document.getElementById("profil-form").reset();
+        };
+
+        // Fonction fléchée : afficher le certificat d'une voiture achetée
+        const voirCertificat = (modele, numero) => {
+            const box = document.getElementById("certificat-msg");
+            const titulaire = document.getElementById("user-nom").textContent;
+            box.style.display = "block";
+            box.textContent = "Certificat : " + modele + " | Titulaire : " + titulaire + " | Réf : " + numero;
+        };
+
+        // Fonction fléchée : newsletter du footer
+        const inscrireNewsletter = () => {
+            const val = document.getElementById("email").value.trim();
+            if (val === "" || val.indexOf("@") === -1) {
+                alert("Entrez un email valide.");
+            } else {
+                alert("Inscription réussie pour : " + val);
+                document.getElementById("email").value = "";
+            }
+        };
+
+        document.getElementById("profil-form").addEventListener("submit", (e) => modifierCompte(e));
+        document.getElementById("btn-cert-1").addEventListener("click", () => voirCertificat("Lamborghini Revuelto", "REV-2026-01"));
+        document.getElementById("btn-cert-2").addEventListener("click", () => voirCertificat("Lamborghini Urus Performante", "URS-2026-02"));
+        document.getElementById("ok").addEventListener("click", () => inscrireNewsletter());
+    </script>
+</body>
+</html>

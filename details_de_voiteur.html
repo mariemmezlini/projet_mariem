@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails du Modèle - Lamborghini</title>
+    <link rel="stylesheet" href="style_d.css">
+    <script src="details.js"></script>
+</head>
+<body>
+    <header>
+        <img src="Capture d’écran_1-11-2026_102330_www.bing.com.jpeg" width="100" height="50" alt="Logo Lamborghini">
+        <ul>
+            <li>
+                <a href="accuiel.html">ACCUEIL</a>
+                <a href="modele.html">MODELES</a>
+                <a href="mon_espace.html">MON ESPACE</a>
+            </li>
+        </ul>
+    </header>
+
+    <main class="details-wrapper">
+        <section class="form-box">
+            <h2>Réserver un essai ou demander un devis</h2>
+            <form id="reservation-form">
+                <label for="nom">Nom et Prénom :</label>
+                <input type="text" id="nom" placeholder="Ex: Mariem Mezlini" required>
+
+                <label for="client-email">Email :</label>
+                <input type="email" id="client-email" placeholder="exemple@email.com" required>
+
+                <label for="tel">Téléphone :</label>
+                <input type="tel" id="tel" placeholder="+216 XX XXX XXX" required>
+
+                <label for="demande">Type de demande :</label>
+                <select id="demande">
+                    <option value="essai">Essai routier (Test Drive)</option>
+                    <option value="devis">Demande de devis / Achat</option>
+                    <option value="brochure">Recevoir la brochure complète</option>
+                </select>
+
+                <label for="message">Message (Optionnel) :</label>
+                <textarea id="message" rows="3" placeholder="Précisez vos préférences (couleur, options...)"></textarea>
+
+                <button type="submit" class="btn-submit">Envoyer la demande</button>
+            </form>
+            <p id="form-feedback" class="feedback-msg"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Lamborghini – A Legacy of Excellence. Founded in 1963 by Ferruccio Lamborghini in Sant'Agata Bolognese, Italy.</p>
+        <a href="#">lambo instagram</a>
+        <input placeholder="Votre email" type="email" id="email">
+        <input type="button" value="ok" id="ok">
+    </footer>
+</body>
+</html>
